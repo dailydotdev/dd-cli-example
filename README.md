@@ -99,3 +99,7 @@ Never send your token anywhere other than `api.daily.dev`.
 pnpm dailydev <command>   # run the CLI
 pnpm typecheck      # tsc --noEmit
 ```
+
+## License
+
+[MIT](LICENSE)
