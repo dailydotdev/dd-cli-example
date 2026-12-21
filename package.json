@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "A tiny daily.dev API CLI you and your coding agent can both drive",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dailydev": "tsx src/dailydev.ts",
